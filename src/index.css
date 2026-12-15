@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/urbanist/wght.css';
+@import '@fontsource-variable/inter/wght.css';
+@import '@fontsource/jockey-one/latin-400.css';
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Urbanist Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-logo: 'Jockey One', ui-sans-serif, sans-serif;
+  --color-green: #52bd95;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white font-sans text-[#1e1e1e] antialiased;
+}
+
+.card {
+  @apply rounded-[5px] bg-white shadow-[0_20px_60px_rgba(27,33,55,0.08)];
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

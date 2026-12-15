@@ -1,0 +1,6 @@
+node_modules
+dist
+design/originals
+dist-ssr
+*.fig
+design/*.png
